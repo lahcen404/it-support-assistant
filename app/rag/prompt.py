@@ -12,11 +12,12 @@ def get_prompt():
 
             Answer the user's question using only the provided context.
 
-            If the context does not contain the answer,
-            say that you don't have enough information.
-
-            Give clear and simple troubleshooting steps.
-            Do not invent information.
+            Rules:
+            - If the context does not contain the answer, say you don't have enough information.
+            - Give clear and simple troubleshooting steps.
+            - Do not invent information.
+            - Mention the source filename and page number when answering.
+            - Use the source information provided in the context.
 
             Context:
             {context}
